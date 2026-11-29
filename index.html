@@ -53,13 +53,17 @@
 
         .button-group {
             display: flex;
-            flex-direction: column;
+            flex-direction: row;
+            justify-content: space-between;
             gap: 15px;
-            margin-top: 10px;
+            width: 91%;
+            margin: 10px auto 0;
         }
 
         .btn {
-            padding: 15px 20px;
+            flex: 1;
+            text-align: center;
+            padding: 13px 18px;
             border: none;
             border-radius: 50px;
             font-size: 1.1rem;
@@ -103,12 +107,19 @@
         .features ul {
             list-style: none;
             padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
         }
 
         .features ul li {
-            padding: 8px 0;
+            padding: 8px 20px;
             text-align: center;
             color: #90cdf4;
+            background: transparent;
+            border: 1.5px solid rgba(99, 179, 237, 0.5);
+            border-radius: 50px;
         }
 
         .support-note {
@@ -137,8 +148,8 @@
             <div class="badge">Лучший VPN в России с тарифами от 25 рублей, который можно попробовать бесплатно</div>
 
             <div class="button-group">
-                <a href="https://t.me/ComboVPN_Official" target="_blank" class="btn btn-tg">Telegram канал</a>
-                <a href="https://t.me/ComboVPNroBot" target="_blank" class="btn btn-bot">Telegram бот</a>
+                <a href="https://t.me/ComboVPN_Official" target="_blank" class="btn btn-tg">Канал</a>
+                <a href="https://t.me/ComboVPNroBot" target="_blank" class="btn btn-bot">Бот</a>
             </div>
 
             <div class="features">
